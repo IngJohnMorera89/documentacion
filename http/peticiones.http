@@ -1,0 +1,26 @@
+### peticion 1 dar bienvenida a usuario
+
+GET http://localhost:8080/menu/bienvenida?nombre=John
+
+### peticion 2 Introduccion Sprin boot
+
+GET http://localhost:8080/menu/introduccion
+
+### peticion 3 Conceptos
+
+GET http://localhost:8080/menu/concepto/bean
+
+### peticion 4 starter
+
+GET http://localhost:8080/menu/starter/web
+
+
+### peticion5 agregar comentario a starter
+
+POST http://localhost:8080/menu/starter/comentario
+Content-Type: application/json
+
+{
+"starter":"web",
+"comentario" : "excelente"    
+}
